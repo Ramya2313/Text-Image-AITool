@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Text-to-Image AI Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Text-to-Image AI Tool</h1>
+
+<!-- TEXT WORKFLOW -->
+<h2>Text Input</h2>
+<textarea id="prompt" placeholder="Enter your prompt..."></textarea>
+<br>
+<button onclick="enhanceText()">Enhance Prompt</button>
+
+<p id="enhancedText"></p>
+
+<button onclick="generateImage()">Generate Image</button>
+
+<!-- IMAGE OUTPUT -->
+<h2>Generated Image</h2>
+<div id="outputImages"></div>
+
+<hr>
+
+<!-- IMAGE WORKFLOW -->
+<h2>Image Upload</h2>
+<input type="file" id="imageUpload">
+<br>
+<button onclick="analyzeImage()">Analyze Image</button>
+
+<p id="imageResults"></p>
+
+<script src="app.js"></script>
+
+</body>
+</html>
